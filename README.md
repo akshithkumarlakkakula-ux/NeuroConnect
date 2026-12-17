@@ -8,13 +8,11 @@
 
 Explainable machine learning for childhood ADHD and sex classification using clinical metadata and functional connectivity.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://neuroconnect.streamlit.app)
+## Interactive Live Demo
+
+## [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://neuroconnect.streamlit.app)
 
 **Research demonstration only. Not a clinical diagnostic tool.**
-
-**Interactive dashboard and Live Demo**
-
-[Explore the interactive dashboard](https://neuroconnect.streamlit.app)
 
 The dashboard uses aggregate results only and does not require participant data.
 
