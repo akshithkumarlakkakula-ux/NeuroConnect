@@ -305,7 +305,7 @@ Use the HTTPS repository URL available under the GitHub Code button.
 
 ```bash
 git clone YOUR_REPOSITORY_URL
-cd NeuroConnect-ML
+cd NeuroConnect
 ```
 
 ### Create a Virtual Environment
