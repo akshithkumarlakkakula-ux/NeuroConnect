@@ -1,0 +1,1 @@
+data/\n*.xlsx\n*holdout_ids*\n__pycache__/\n.pytest_cache/\n.venv/\n*.joblib\n

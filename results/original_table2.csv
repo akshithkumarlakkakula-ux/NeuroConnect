@@ -1,0 +1,3 @@
+Model,Held-out N,ADHD F1 (weighted),Sex F1 (weighted),Project score (mean of the two),ADHD accuracy,Sex accuracy
+Final Ensemble (Soft Voting + Nested Thresh),243,0.889,0.734,0.812,0.798,0.728
+Reference: Always positive,243,0.851,0.624,0.738,0.687,0.342

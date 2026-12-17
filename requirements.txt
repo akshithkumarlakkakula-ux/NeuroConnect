@@ -1,0 +1,9 @@
+numpy
+pandas
+openpyxl
+scipy>=1.11
+scikit-learn>=1.2
+xgboost>=2
+matplotlib
+streamlit
+pytest
