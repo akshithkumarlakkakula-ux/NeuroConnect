@@ -12,18 +12,9 @@ Explainable machine learning for childhood ADHD and sex classification using cli
 
 **Research demonstration only. Not a clinical diagnostic tool.**
 
-**Live Demo**
+**Interactive dashboard and Live Demo**
 
 [Explore the interactive dashboard](https://neuroconnect.streamlit.app)
-
-## Interactive dashboard
-
-[Deploy on Streamlit Community Cloud](https://share.streamlit.io/) — choose your GitHub repository, branch `main`, and `app.py`. After deployment replace this link with the assigned app URL. No live app has been deployed yet.
-
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
 
 The dashboard uses aggregate results only and does not require participant data.
 
