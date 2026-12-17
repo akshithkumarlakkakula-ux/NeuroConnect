@@ -1,8 +1,20 @@
 # NeuroConnect-ML
 
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-orange)
+![XGBoost](https://img.shields.io/badge/XGBoost-ML-green)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
+![Explainable AI](https://img.shields.io/badge/XAI-TreeSHAP-purple)
+
 Explainable machine learning for childhood ADHD and sex classification using clinical metadata and functional connectivity.
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://neuroconnect.streamlit.app)
+
 **Research demonstration only. Not a clinical diagnostic tool.**
+
+**Live Demo**
+
+[Explore the interactive dashboard](https://neuroconnect.streamlit.app)
 
 ## Interactive dashboard
 
